@@ -15,7 +15,7 @@ Range, however it can be extended for floating point or decrementing range
 These instructions will get you a copy of the project up and running on your local
 machine for development and testing purposes.
 
-Prerequisites:
+### Prerequisites:
 
 Technology / Language: Java JDK 1.8
 
