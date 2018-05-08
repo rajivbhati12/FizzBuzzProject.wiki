@@ -43,6 +43,8 @@ Terminal:
 * `mvn -Dtest=FizzBuzzIntegrationTest test`
 * `mvn test` - To run both Unit and Integration
 
+Note: A logger is implemented to print input and output only for Integration Test
+
 ## Running the Application:
 Intellij/IDE:
 * Add New Configuration of Application Type:
