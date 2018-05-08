@@ -1,5 +1,3 @@
-Welcome to the FizzBuzzProject wiki!
-
 FuzzBuzzzProject is developed using test-first approach to produce result of
 contiguous range of integers with fizz, buzz and fizzbuzz for numbers that are multiples
 of 3, 5, 15 and lucky that contains 3 from a given range A report at the end of the output
@@ -18,8 +16,11 @@ These instructions will get you a copy of the project up and running on your loc
 machine for development and testing purposes.
 
 Prerequisites:
+
 Technology / Language: Java JDK 1.8
+
 Build Tool: Maven
+
 Dependency Artifact:
 * junit:junit:jar:4.12
 * org.hamcrest:hamcrest-core:jar:1.3
